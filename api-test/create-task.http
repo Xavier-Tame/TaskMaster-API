@@ -1,0 +1,10 @@
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "title": "Test title 3",
+  "description": "Test description 3",
+  "dueDate": "2026-03-03T09:40:51Z",
+  "priorityLevel": "High",
+  "status": "Completed"
+}

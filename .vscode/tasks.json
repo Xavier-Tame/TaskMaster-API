@@ -1,0 +1,17 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Go Project",
+            "type": "shell",
+            "command": "go build",
+            "group": "build"
+        },
+        {
+            "label": "Run Go Project",
+            "type": "shell",
+            "command": "go run .",
+            "group": "test"
+        }
+    ]
+}

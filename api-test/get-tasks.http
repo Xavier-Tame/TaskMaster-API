@@ -1,0 +1,2 @@
+GET http://localhost:8080/tasks?status=In-Progress
+Content-Type: application/json

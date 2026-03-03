@@ -1,0 +1,10 @@
+PUT http://localhost:8080/tasks/2
+Content-Type: application/json
+
+{
+  "title": "Test title 2 to 1",
+  "description": "Test description 2 to 1",
+  "dueDate": "2026-03-03T09:40:51Z",
+  "priorityLevel": "Low",
+  "status": "In-Progress"
+}
